@@ -1,159 +1,53 @@
-<div align="center">
+# Ashutosh Ramesh Bhosale
 
-# Ashutosh Bhosale
-### Data Engineer · Analyst · Storyteller with numbers
+**Technical Business Analyst | Data Analytics | Data Engineering**
 
-Sydney, Australia · Open to roles nationwide
+Sydney, Australia · Open to opportunities across Australia
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-bhosalee/)
-[![Email](https://img.shields.io/badge/Email-12352C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashutoshbhosale1999@gmail.com)
-[![AusPop](https://img.shields.io/badge/Live_App-AusPop-1FA6A0?style=for-the-badge)](https://auspop.apps.grok.bot)
-[![Tableau](https://img.shields.io/badge/Tableau-Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/AustraliasPopulationGrowthAfterCOVIDWherethe202324ReboundLanded/AustraliasPopulationReboundAfterCOVIDWhereGrowthLanded202324?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[LinkedIn](https://www.linkedin.com/in/ashutosh-bhosalee/) · [Email](mailto:ashutoshbhosale1999@gmail.com) · [Tableau Public](https://public.tableau.com/views/AustraliasPopulationGrowthAfterCOVIDWherethe202324ReboundLanded/AustraliasPopulationReboundAfterCOVIDWhereGrowthLanded202324)
 
-<img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=600&size=22&pause=1200&color=1FA6A0&center=true&vCenter=true&width=620&lines=SQL+%C2%B7+Python+%C2%B7+Medallion+DWH;Tableau+data+stories;ETL+pipelines+that+stay+clean;Building+in+Sydney+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing headline" />
+I connect business needs, process and system requirements with the data needed to make decisions. My portfolio combines technical business analysis, SQL-based data engineering and interactive analytics.
 
-</div>
+## Featured projects
 
----
+| Project | What to review | Skills demonstrated |
+|---|---|---|
+| [Digital Banking & KYC Transformation](https://github.com/Ashb8/digital-banking-kyc-transformation) | Simulated retail onboarding transformation: requirements, risk controls, API integration, UAT and synthetic funnel analytics | KYC, requirements traceability, business rules, process mapping, SQL |
+| [Enterprise ITSM Transformation](https://github.com/Ashb8/enterprise-itsm-transformation) | Simulated service-desk redesign: workflow, approvals, SLA monitoring and delivery governance | Stakeholder analysis, functional/NFR requirements, process modelling, UAT |
+| [SQL Server Data Warehouse](https://github.com/Ashb8/Data-Warehouse-SQL-Project) | CRM/ERP CSV ingestion, Bronze–Silver–Gold processing, dimensional model and data quality | T-SQL, ETL, medallion architecture, star schema |
+| [AusPop](https://github.com/Ashb8/auspop) | Interactive Australian population data story; [web demo](https://auspop.apps.grok.bot) and [Tableau workbook](https://public.tableau.com/views/AustraliasPopulationGrowthAfterCOVIDWherethe202324ReboundLanded/AustraliasPopulationReboundAfterCOVIDWhereGrowthLanded202324) | Data visualisation, Tableau, TypeScript, analytics storytelling |
 
-## The short version
+The two transformation projects are independent **simulated case studies**, not claims of actual client delivery or realised business benefits. AusPop's web charts use labelled sample figures; its Tableau workbook is the published analytical reference.
 
-I like taking messy source data and turning it into something a human can trust:
-warehouses, models, dashboards, and clear stories.
+## Portfolio walkthroughs
 
-Right now I’m building a portfolio that shows both sides of the craft —
-**engineering** (SQL / ETL / medallion) and **storytelling** (Tableau + interactive web).
+### Technical business analysis
 
----
+- [Banking requirements](https://github.com/Ashb8/digital-banking-kyc-transformation/tree/main/03-requirements) → [activation rules and interface controls](https://github.com/Ashb8/digital-banking-kyc-transformation/tree/main/05-solution-design) → [validation and UAT](https://github.com/Ashb8/digital-banking-kyc-transformation/tree/main/06-testing)
+- [ITSM requirements](https://github.com/Ashb8/enterprise-itsm-transformation/tree/main/03-requirements) → [solution design](https://github.com/Ashb8/enterprise-itsm-transformation/tree/main/05-solution-design) → [test traceability](https://github.com/Ashb8/enterprise-itsm-transformation/tree/main/06-testing)
 
-## Charts & diagrams
+### Data engineering & analytics
 
-<p align="center">
-  <img src="assets/population-rebound.svg" alt="Australia population rebound chart" width="900" />
-</p>
+![Medallion architecture walkthrough](assets/medallion-flow.svg)
 
-<p align="center">
-  <img src="assets/medallion-flow.svg" alt="Medallion Bronze Silver Gold diagram" width="900" />
-</p>
+| SQL warehouse model | AusPop explorer |
+|---|---|
+| [![Star schema](https://raw.githubusercontent.com/Ashb8/Data-Warehouse-SQL-Project/main/docs/data_model.png)](https://github.com/Ashb8/Data-Warehouse-SQL-Project) | [![Metro LGA explorer](assets/auspop-lga-metro.png)](https://github.com/Ashb8/auspop) |
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+## Technical toolkit
 
-**AusPop · LGA growth (Metro)**  
-<a href="https://auspop.apps.grok.bot"><img src="assets/auspop-lga-metro.png" alt="AusPop metro LGA chart screenshot" width="100%" /></a>
+| Business analysis | Data & engineering | Reporting & development |
+|---|---|---|
+| Requirements elicitation, stakeholder mapping, AS-IS / TO-BE, user stories, acceptance criteria, UAT, RAID | SQL, T-SQL, SQL Server, Python, ETL, dimensional modelling, data quality | Tableau, Power BI, Excel, TypeScript, Next.js, Git |
 
-</td>
-<td width="50%" valign="top" align="center">
+## Education
 
-**SQL Warehouse · architecture**  
-<a href="https://github.com/Ashb8/Data-Warehouse-SQL-Project"><img src="https://raw.githubusercontent.com/Ashb8/Data-Warehouse-SQL-Project/main/docs/arch.png" alt="Data warehouse architecture" width="100%" /></a>
+- Master of Computer Science — University of Wollongong, Australia
+- Bachelor of Engineering (Computer Engineering)
+- Diploma in Computer Science
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
+## Connect
 
-**Star schema model**  
-<a href="https://github.com/Ashb8/Data-Warehouse-SQL-Project"><img src="https://raw.githubusercontent.com/Ashb8/Data-Warehouse-SQL-Project/main/docs/data_model.png" alt="Star schema data model" width="100%" /></a>
+I'm interested in Technical Business Analyst, Data Analyst and Data Engineering opportunities where I can bridge business requirements, systems and data.
 
-</td>
-<td width="50%" valign="top" align="center">
-
-**Data flow**  
-<a href="https://github.com/Ashb8/Data-Warehouse-SQL-Project"><img src="https://raw.githubusercontent.com/Ashb8/Data-Warehouse-SQL-Project/main/docs/data_flow.png" alt="Warehouse data flow" width="100%" /></a>
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured builds
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### AusPop
-**Where Australia’s post-COVID growth landed**
-
-Interactive web companion + Tableau Public analysis of the 2023–24 rebound.
-
-- National trend → states → LGAs
-- Metro vs regional filters
-- Live app + embedded workbook
-
-[Open live site](https://auspop.apps.grok.bot) · [Code](https://github.com/Ashb8/auspop) · [Tableau](https://public.tableau.com/views/AustraliasPopulationGrowthAfterCOVIDWherethe202324ReboundLanded/AustraliasPopulationReboundAfterCOVIDWhereGrowthLanded202324?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-</td>
-<td width="50%" valign="top">
-
-### SQL Data Warehouse
-**Bronze → Silver → Gold on SQL Server**
-
-End-to-end warehouse from CRM + ERP CSVs into a star schema.
-
-- Medallion architecture
-- Dimensional modelling
-- Data catalog + analytics SQL
-
-[Open repo](https://github.com/Ashb8/Data-Warehouse-SQL-Project)
-
-</td>
-</tr>
-</table>
-
----
-
-## Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,nextjs,nodejs,git,github,vscode&theme=light" alt="Skill icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-12352C?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/T--SQL-1FA6A0?style=flat-square" alt="T-SQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/ETL-3D7A6B?style=flat-square" alt="ETL" />
-  <img src="https://img.shields.io/badge/Medallion_DWH-0B241E?style=flat-square" alt="Medallion DWH" />
-  <img src="https://img.shields.io/badge/Dimensional_Modelling-C4A35A?style=flat-square" alt="Dimensional Modelling" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-</p>
-
----
-
-## GitHub pulse
-
-<p align="center">
-  <a href="https://github.com/Ashb8/auspop"><img src="https://img.shields.io/badge/auspop-TypeScript-1FA6A0?style=for-the-badge&logo=typescript&logoColor=white" alt="auspop" /></a>
-  <a href="https://github.com/Ashb8/Data-Warehouse-SQL-Project"><img src="https://img.shields.io/badge/SQL_Warehouse-T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Warehouse" /></a>
-  <a href="https://auspop.apps.grok.bot"><img src="https://img.shields.io/badge/Live_demo-AusPop-12352C?style=for-the-badge" alt="Live demo" /></a>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/1FA6A0/Ashb8" width="100%" alt="Ashb8 contribution graph" />
-</p>
-
----
-
-## Currently exploring
-
-- Cleaner medallion pipelines and dimensional models
-- Analytics storytelling that hiring managers can click through in 60 seconds
-- Teams in Sydney (or remote AU) that care about data quality + clear narrative
-
----
-
-<div align="center">
-
-### Let’s build something useful with data
-
-[LinkedIn](https://www.linkedin.com/in/ashutosh-bhosalee/) · [AusPop](https://auspop.apps.grok.bot) · [Email](mailto:ashutoshbhosale1999@gmail.com)
-
-<sub>Profile home powered by <code>Ashb8/Ashb8</code></sub>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/ashutosh-bhosalee/) · [Email](mailto:ashutoshbhosale1999@gmail.com)
